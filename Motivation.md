@@ -1,0 +1,1 @@
+I'm an Erlang programmer by day and I was thinking at work about a previous project (erl_boids) that I could create a mud with a graph of processes that would propagate messages. So I decided to try it out. 
