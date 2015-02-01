@@ -1,9 +1,11 @@
 There is a working example in erlmud_world and I've put some instructions in the README, but here's an example of what happens anyway.
 
 Objects:
+
 room1(player1, sword1) <-n- exit1 -s-> room2
 
 where:
+
 room1 contains player1 and sword1
 room1 has an exit south (s) to room2
 room2 has an exit north (n) to room1
