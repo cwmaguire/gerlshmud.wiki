@@ -2,7 +2,7 @@ Messages are typically {attempt, {Command, argument1, ..., argumentN}, Procs}.
 
 Procs is {Done, Next, Subs}.
 
-Done is the list of processes that have allowed this message to pass.
+Done is the list of processes that have allowed this message to pass (and that we don't want to send the message back to, creating a cycle.)
 
 Next is the list of processes that still need to get this message (if it keeps succeeding).
 
