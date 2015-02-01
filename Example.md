@@ -1,4 +1,4 @@
-There's an working example in erlmud_world and I've put some instructions in the README, but here's an example of what happens anyway.
+There is a working example in erlmud_world and I've put some instructions in the README, but here's an example of what happens anyway.
 
 Objects:
 room1(player1, sword1) <-s- exit1 -s-> room2
