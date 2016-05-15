@@ -1,3 +1,6 @@
+May 15, 2016
+     Items in a character's inventory are child items of the character. This should probably change. A character's inventory should be a process that can control what can fit in the inventory; or maybe that's more the job of the character's attributes like strength, or the job of containers. Though this isn't an inventory management simulator. Still, looking at a room shouldn't display item's belonging to a character in the room.
+
 May 14, 2016
 
      If the room sends a describe then each character has to resend
