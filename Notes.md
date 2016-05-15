@@ -1,9 +1,9 @@
 I've been taking notes as I've developed this and I figured I should share them as it might be helpful to figure out how and why Erlmud is the way it is.
 
 [[Looking and Describing]]  
-[[Add item to body part]  
-[[Testing with connection]  
-[[Counterattack behaviour]  
+[[Add item to body part]]  
+[[Testing with connection]]  
+[[Counterattack behaviour]]  
 [[Message Limits]]  
 [[Object Died]]  
 [[Objectives]]  
