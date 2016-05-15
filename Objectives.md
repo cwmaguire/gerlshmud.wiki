@@ -1,0 +1,7 @@
+Oct 19, 2015
+
+    Wipe out a colony of X by sabotaging equipment, planting viruses, etc.
+
+    Terry was talking about Planetbase where you have to keep your colonists or whatever
+    alive. What if you played the reverse role and tried to wipe out a colony of resilient creatures?
+    (Like a sentient version of cockroaches or rats).
