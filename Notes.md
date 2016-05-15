@@ -7,3 +7,5 @@ I've been taking notes as I've developed this and I figured I should share them 
 [Testing with connection](Testing with connection)
 
 [Counterattack behaviour](Counterattack behaviour)
+
+[Message Limits](Message Limits)
