@@ -1,0 +1,7 @@
+Sept 26, 2015
+
+     REST interface for subscribing ?
+     Publish through HTTP calls?
+
+          I want people to be able to tie into erlmud without having to have
+          an erlang process or node.
