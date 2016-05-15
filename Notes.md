@@ -1,4 +1,5 @@
 I've been taking notes as I've developed this and I figured I should share them as it might be helpful to figure out how and why Erlmud is the way it is.
 
 [Looking and Describing](Looking and Describing (formerly Searching))
+
 [Add item to body part](Add item to body part)
