@@ -5,3 +5,5 @@ I've been taking notes as I've developed this and I figured I should share them 
 [Add item to body part](Add item to body part)
 
 [Testing with connection](Testing with connection)
+
+[Counterattack behaviour](Counterattack behaviour)
