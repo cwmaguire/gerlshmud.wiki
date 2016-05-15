@@ -9,3 +9,15 @@ I've been taking notes as I've developed this and I figured I should share them 
 [Counterattack behaviour](Counterattack behaviour)
 
 [Message Limits](Message Limits)
+
+[Object Died](Object Died)
+
+[Objectives](Objectives)
+
+[Modding](Modding)
+
+[Logging](Logging)
+
+[Test Ideas](Test Ideas)
+
+[Attack Behaviour Test](Attack Behaviour Test)
