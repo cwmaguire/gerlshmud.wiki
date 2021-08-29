@@ -1,4 +1,4 @@
-I've been taking notes as I've developed this and I figured I should share them as it might be helpful to figure out how and why Erlmud is the way it is. This was a bit of pain to manually import so unless I can find an easier way of importing I might not bother keeping this up to date.
+I've been taking notes as I've developed this and I figured I should share them as it might be helpful to figure out how and why Erlmud is the way it is. This was a bit of pain to manually import so unless I can find an easier way of importing I might not bother keeping this up to date. (2021-08-28 Uh, yeah, I forgot these were here. Everything is in Evernote. :) )
 
 [[Looking and Describing|Looking and Describing (formerly Searching)]]  
 [[Add item to body part]]  
